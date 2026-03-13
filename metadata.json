@@ -1,0 +1,7 @@
+{
+  "name": "Complaint Management System",
+  "description": "A high-converting, scalable platform designed to solve all complaint-related problems quickly and transparently with AI-powered resolution tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
